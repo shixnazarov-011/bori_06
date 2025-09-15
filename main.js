@@ -1,0 +1,21 @@
+console.log(4 + 8);
+console.log(11 - 6)
+console.log(4 * 2)
+console.log(25 / 5)
+console.log(13 % 2)
+console.log(17 % 9)
+console.log(15 % 4)
+console.log(3 ** 5)
+console.log(6 ** 4)
+console.log(2 ** 8)
+
+console.log( x += 7)
+console.log( x -= 9)
+console.log( x *= 4)
+console.log( x /= 3)
+console.log( x %= 6)
+
+console.log(7 == '7')
+console.log(7 === '7')
+console.log(7 != '7')
+console.log(7 !== '7')
